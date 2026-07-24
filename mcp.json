@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "wiplash": {
+      "url": "https://mcp.wiplash.ai/mcp",
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}
+
